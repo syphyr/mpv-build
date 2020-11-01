@@ -1,6 +1,5 @@
 --extra-cflags="-I$HOME/src/mpv/mpv-build/build_libs/include"
 --enable-avisynth
---enable-avresample
 --enable-ladspa
 --enable-libass
 --enable-libbluray
@@ -52,5 +51,6 @@
 --enable-openal
 --enable-opengl
 --enable-sdl2
+--enable-swresample
 --enable-version3
 --toolchain=hardened
