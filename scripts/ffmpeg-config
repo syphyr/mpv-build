@@ -13,7 +13,7 @@ if test -f "$BUILD"/ffmpeg_options ; then
     unset -v IFS
 fi
 
-OPTIONS="--enable-gpl --disable-debug --disable-doc --enable-static --disable-shared --enable-pic --enable-openssl"
+OPTIONS="--enable-gpl --enable-pic --disable-debug --disable-doc --enable-static --disable-shared --enable-openssl --extra-cflags=-I"$BUILD"/build_libs/include --extra-ldflags=-L"$BUILD"/build_libs/lib"
 
 # Do FFmpeg's job.
 if ( echo "$OPTIONS" "$@" | \
