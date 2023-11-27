@@ -10,7 +10,7 @@ if test -f "$BUILD"/libass_options ; then
     unset -v IFS
 fi
 
-OPTIONS="--enable-static --disable-shared --with-pic"
+OPTIONS="--enable-static --disable-shared --with-pic --enable-libunibreak"
 
 case "$PKG_CONFIG_PATH" in
   '')
