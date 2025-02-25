@@ -2,3 +2,4 @@
 -Ddvbin=enabled
 -Ddvdnav=enabled
 -Dcdda=enabled
+-Dlibmpv=false
