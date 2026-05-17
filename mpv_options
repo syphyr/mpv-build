@@ -3,3 +3,4 @@
 -Ddvdnav=enabled
 -Dcdda=enabled
 -Dlibmpv=false
+-Dlibcurl=enabled
