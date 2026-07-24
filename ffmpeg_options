@@ -47,7 +47,6 @@
 --enable-libzmq
 --enable-libzvbi
 --enable-nonfree
---enable-omx
 --enable-openal
 --enable-opengl
 --enable-openssl
