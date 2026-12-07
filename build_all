@@ -1,15 +1,15 @@
-sudo update-alternatives --set gcc /usr/bin/gcc-8
-sudo update-alternatives --set g++ /usr/bin/g++-8
-sudo update-alternatives --set cpp /usr/bin/cpp-8
+#sudo update-alternatives --set gcc /usr/bin/gcc-8
+#sudo update-alternatives --set g++ /usr/bin/g++-8
+#sudo update-alternatives --set cpp /usr/bin/cpp-8
 
-sudo update-alternatives --set python3 /usr/bin/python3.14
-python3 --version
+#sudo update-alternatives --set python3 /usr/bin/python3.14
+#python3 --version
 
 #python3 -m pip download ninja
 #python3 -m pip download cmake
 
-python3 -m pip install --user tools/ninja-1.11.1.1-py2.py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl
-python3 -m pip install --user tools/cmake-3.26.4-py2.py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+#python3 -m pip install --user tools/ninja-1.11.1.1-py2.py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl
+#python3 -m pip install --user tools/cmake-3.26.4-py2.py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
 
 #cd mpv-build
 
@@ -19,11 +19,11 @@ mk-build-deps
 mv mpv-build-deps_*_amd64.deb ../
 dpkg-buildpackage -uc -us -b -j4
 
-python3 -m pip uninstall -y ninja
-python3 -m pip uninstall -y cmake
+#python3 -m pip uninstall -y ninja
+#python3 -m pip uninstall -y cmake
 
-sudo update-alternatives --auto python3
+#sudo update-alternatives --auto python3
 
-sudo update-alternatives --auto gcc
-sudo update-alternatives --auto g++
-sudo update-alternatives --auto cpp
+#sudo update-alternatives --auto gcc
+#sudo update-alternatives --auto g++
+#sudo update-alternatives --auto cpp
