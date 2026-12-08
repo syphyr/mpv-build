@@ -47,7 +47,6 @@
 --enable-libzvbi
 --enable-nonfree
 --enable-openal
---enable-opengl
 --enable-sdl2
 --enable-swresample
 --enable-version3
