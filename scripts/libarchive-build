@@ -3,6 +3,9 @@ set -e
 
 make -C libarchive/build install "$@"
 
+sed -i '/^Libs\.private:/d' build_libs/lib/pkgconfig/libarchive.pc
+sed -i 's|^Libs:.*|Libs: -L${libdir} -larchive -lz -lbz2 -llzma -llz4 -lzstd -lcrypto -lxml2 -lacl -lssl -lm|' build_libs/lib/pkgconfig/libarchive.pc
+
 rm build_libs/lib/libarchive.so
 rm build_libs/lib/libarchive.so.13
 rm build_libs/lib/libarchive.so.13.9.0

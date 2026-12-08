@@ -3,8 +3,13 @@ set -e
 
 ninja install -C shaderc/build "$@"
 
+cp -f shaderc/build/libshaderc_util/libshaderc_util.a build_libs/lib/
+
+sed -i '/^Libs\.private:/d' build_libs/lib/pkgconfig/shaderc_static.pc
+sed -i 's|^Libs:.*|Libs: -L${libdir} -Wl,--start-group -lshaderc -lshaderc_util -lglslang -lSPIRV-Tools-opt -lSPIRV-Tools -Wl,--end-group|' build_libs/lib/pkgconfig/shaderc_static.pc
+cp -f build_libs/lib/pkgconfig/shaderc_static.pc build_libs/lib/pkgconfig/shaderc.pc
+
 rm build_libs/lib/libshaderc_shared.so
 rm build_libs/lib/libshaderc_shared.so.1
-rm build_libs/lib/pkgconfig/shaderc.pc
 rm build_libs/lib/libSPIRV-Tools-shared.so
 rm build_libs/lib/pkgconfig/SPIRV-Tools-shared.pc
